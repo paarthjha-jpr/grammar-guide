@@ -1,0 +1,104 @@
+{
+  "chapter_name": "Handicrafts",
+  "grammar_focus": "Nouns, Pronouns and Adjectives",
+  "sections": {
+    "beginning": {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The morning sun filtered through the workshop windows as Aanya walked into her grandfather's block-printing studio in Bhuj. Wooden blocks of every size lined the shelves — some older than her grandmother herself.\n\n\"Dadu, how many blocks do you have?\" she asked, running her fingers over the intricate carvings.\n\n\"I have a few hundred,\" he smiled, \"but only a few are truly precious. These belonged to my father.\"\n\nHe taught himself this craft when he was younger than Aanya. Now, watching her curiosity, he reminded himself why this work mattered. The artisans in the village had helped each other through difficult times, sharing dyes and techniques with one another."
+        }
+      ]
+    },
+    "continuation_1": {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Aanya picked up a carved block — it was heavier than she expected. \"This one is more beautiful than the others,\" she said. \"The pattern is the finest I've seen!\"\n\n\"That's the oldest block in our collection,\" Dadu replied proudly. \"Your great-grandmother carved it herself. She was better at carving than anyone in the district.\"\n\nThere wasn't much indigo dye left in the workshop, but there was enough fabric to start a new batch. Dadu explained that few artisans still used natural dyes these days — most had switched to chemical ones. \"A few of us remain,\" he said quietly. \"We keep the old ways alive.\""
+        }
+      ]
+    },
+    "continuation_2": {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Aanya watched as Dadu pressed the block onto the cloth with practised precision. Each impression had to align perfectly with the previous one — the passers-by who visited the workshop always marvelled at how the patterns connected seamlessly.\n\n\"Can I try it myself?\" she asked.\n\n\"Of course. But remember — the craft speaks for itself when you give it patience.\"\n\nAanya pressed the block carefully. Her first attempt wasn't perfect, but Dadu encouraged her. \"Every master craftsperson started exactly where you are now. The mothers-in-law of this village used to say: the cloth remembers every hand that touches it.\""
+        }
+      ]
+    },
+    "ending": {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "By evening, Aanya and her grandfather had created something together — a small piece of Ajrakh fabric that connected them to generations of artisans who had worked with each other to keep this tradition alive. Aanya held it up to the fading light, admiring the deep indigo patterns.\n\n\"This is the most beautiful thing I've ever made,\" she whispered.\n\nDadu placed his hand on her shoulder. \"And it is only the beginning.\""
+        }
+      ]
+    }
+  },
+  "mcqs": {
+    "set_1": [
+      {
+        "id": "mcq_1",
+        "question": "Choose the correct word: 'There wasn't _____ dye left in the pot.'",
+        "options": ["many", "much", "few", "a lot"],
+        "correct": 1,
+        "grammar_concept": "Much vs Many",
+        "explanation": "'Dye' is something we cannot count (uncountable noun), so we use 'much' with it. We use 'many' for things we can count, like blocks or patterns.",
+        "story_reference": "beginning"
+      },
+      {
+        "id": "mcq_2",
+        "question": "Fill in the blank: 'She taught _____ the art when she was young.'",
+        "options": ["herself", "themselves", "each other", "myself"],
+        "correct": 0,
+        "grammar_concept": "Reflexive pronouns",
+        "explanation": "When one person does something to the same person (she taught she), we use 'herself'. This is called a reflexive pronoun — the action reflects back to the doer.",
+        "story_reference": "beginning"
+      }
+    ],
+    "set_2": [
+      {
+        "id": "mcq_3",
+        "question": "Pick the correct sentence:",
+        "options": [
+          "This block is more finer than that one.",
+          "This block is finer than that one.",
+          "This block is most fine than that one.",
+          "This block is finest than that one."
+        ],
+        "correct": 1,
+        "grammar_concept": "Comparative adjectives",
+        "explanation": "When comparing two things, short adjectives add -er: fine → finer. Don't add 'more' as well — 'more finer' is wrong because you're doubling up. Just say 'finer than'.",
+        "story_reference": "continuation_1"
+      },
+      {
+        "id": "mcq_4",
+        "question": "What is the plural of 'passer-by'?",
+        "options": ["passer-bys", "passers-by", "passers-bys", "passer-bies"],
+        "correct": 1,
+        "grammar_concept": "Compound noun plurals",
+        "explanation": "In words like passer-by, the main word is 'passer' (the person who passes). We add -s to that main word: passers-by. Same rule: mother-in-law → mothers-in-law.",
+        "story_reference": "continuation_2"
+      },
+      {
+        "id": "mcq_5",
+        "question": "Fill in the blank: 'The artisans helped _____ through many seasons.'",
+        "options": ["themselves", "himself", "each other", "ourselves"],
+        "correct": 2,
+        "grammar_concept": "Reciprocal pronouns",
+        "explanation": "When two or more people do the same action back and forth, we use 'each other' (for two) or 'one another' (for more than two). The artisans helped each other — they all gave and received help.",
+        "story_reference": "continuation_1"
+      }
+    ]
+  },
+  "flow": [
+    { "type": "story", "id": "beginning" },
+    { "type": "mcq_set", "id": "set_1" },
+    { "type": "story", "id": "continuation_1" },
+    { "type": "quick_exercise" },
+    { "type": "story", "id": "continuation_2" },
+    { "type": "mcq_set", "id": "set_2" },
+    { "type": "story", "id": "ending" },
+    { "type": "full_exercise" }
+  ]
+}
